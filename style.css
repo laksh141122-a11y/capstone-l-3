@@ -1,0 +1,55 @@
+body{
+    margin:0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.topnav{
+    overflow:hidden;
+    background-color: aqua;
+}
+.topnav a{
+    color: blue;
+    text-align:center;
+    padding: 15px 15px 15px 15px;
+    text-decoration:none;
+}
+.topnav a:hover{
+    background-color: darksalmon;
+}
+.topnav a:active{
+    background-color: deeppink;
+}
+
+.pimg1 {
+    position:relative;
+    opacity:0.70;
+    background-position: center;
+    background-size:cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+.pimg1{
+    background-image:url('travelling_codingal.jpeg');
+    min-height:500px;
+}
+.section-dark{
+    background-color: darkblue;
+    color: aliceblue;
+}
+.ptext .border {
+    background-color:black ;
+    color: white;
+    padding: 20px;
+}
+.ptext .border .trans {
+    background-color:transparent;
+}
+.ptext {
+    position:absolute;
+    top:50%;
+    width: 100%;
+    text-align:center;
+    color:black;
+    font-size:20px;
+    letter-spacing:8px;
+    text-transform:uppercase;
+}
